@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General help
+    url: https://github.com/OWNER/QuickLook-Enhanced/discussions
+    about: "\"Space does nothing\" basics, plugin install, low-RAM advice."
+  - name: Upstream QuickLook
+    url: https://github.com/QL-Win/QuickLook/issues
+    about: Bugs that reproduce on vanilla 4.1.0.
