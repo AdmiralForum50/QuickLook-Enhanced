@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0b0f1a"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#22304d"/>
+  <rect width="960" height="42" rx="12" fill="#111827"/>
+  <rect y="30" width="960" height="12" fill="#111827"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#8496b5" font-size="13">QuickLook — Settings · Previewers</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#0d1320"/>
+  <text x="48" y="102" fill="#eef4ff" font-size="19" font-weight="700">Previewers</text>
+  <text x="48" y="124" fill="#6d7f9f" font-size="12">180+ built-in handlers. Enable or disable per type; third-party plugins load from the Plugins folder.</text>
+  <rect x="48" y="142" width="440" height="34" rx="7" fill="#0b0f1a" stroke="#22304d"/>
+  <text x="62" y="164" fill="#5d708f" font-size="11.5">Filter formats…</text>
+  <g font-size="12">
+    <rect x="48" y="190" width="864" height="42" rx="8" fill="#111827" stroke="#22304d"/>
+    <text x="66" y="216" fill="#dfe8f7">Documents (pdf, docx, xlsx, md…)</text>
+    <rect x="840" y="200" width="34" height="20" rx="10" fill="#2563eb"/><circle cx="864" cy="210" r="7" fill="#e8f0ff"/>
+    <rect x="48" y="240" width="864" height="42" rx="8" fill="#111827" stroke="#22304d"/>
+    <text x="66" y="266" fill="#dfe8f7">Images incl. RAW (cr3, nef, arw, heic…)</text>
+    <rect x="840" y="250" width="34" height="20" rx="10" fill="#2563eb"/><circle cx="864" cy="260" r="7" fill="#e8f0ff"/>
+    <rect x="48" y="290" width="864" height="42" rx="8" fill="#111827" stroke="#22304d"/>
+    <text x="66" y="316" fill="#dfe8f7">Archives (zip, 7z, rar, tar) — listing + size</text>
+    <rect x="840" y="300" width="34" height="20" rx="10" fill="#2563eb"/><circle cx="864" cy="310" r="7" fill="#e8f0ff"/>
+    <rect x="48" y="340" width="864" height="42" rx="8" fill="#111827" stroke="#22304d"/>
+    <text x="66" y="366" fill="#dfe8f7">Fonts (ttf, otf, woff2) — sample grid</text>
+    <rect x="840" y="350" width="34" height="20" rx="10" fill="#2563eb"/><circle cx="864" cy="360" r="7" fill="#e8f0ff"/>
+    <rect x="48" y="390" width="864" height="42" rx="8" fill="#111827" stroke="#22304d"/>
+    <text x="66" y="416" fill="#dfe8f7">Video / audio with GPU decode</text>
+    <rect x="840" y="400" width="34" height="20" rx="10" fill="#2563eb"/><circle cx="864" cy="410" r="7" fill="#e8f0ff"/>
+    <rect x="48" y="440" width="864" height="42" rx="8" fill="#111827" stroke="#22304d"/>
+    <text x="66" y="466" fill="#dfe8f7">Cloud placeholders (OneDrive, Dropbox) — fetch on space</text>
+    <rect x="840" y="450" width="34" height="20" rx="10" fill="#2563eb"/><circle cx="864" cy="460" r="7" fill="#e8f0ff"/>
+  </g>
+  <rect x="48" y="496" width="420" height="44" rx="8" fill="#0b0f1a" stroke="#22304d"/>
+  <text x="66" y="522" fill="#9db1d1" font-size="11.5">Low-RAM mode: previews capped at 1 200 px, 5 % CPU</text>
+  <rect x="492" y="496" width="420" height="44" rx="8" fill="#0b0f1a" stroke="#22304d"/>
+  <text x="510" y="522" fill="#9db1d1" font-size="11.5">Plugin folder: %APPDATA%\QuickLook\Plugins</text>
+</svg>
