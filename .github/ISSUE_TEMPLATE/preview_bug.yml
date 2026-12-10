@@ -1,0 +1,43 @@
+name: Preview breakage
+description: A format previews wrongly, blank, or crashes
+title: "[Preview] <extension>"
+labels: ["previewer", "bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 4.2.1
+    validations:
+      required: true
+  - type: input
+    id: ext
+    attributes:
+      label: File type / extension
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: Symptom
+      options: [Blank preview, Wrong colours, Crash on open, File stays locked, Slow above 3 s, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Steps and sample file description
+      description: Size, source device, whether the file is cloud-backed or local.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows build
+    validations:
+      required: true
+  - type: input
+    id: plugin
+    attributes:
+      label: Third-party plugins loaded?
+      placeholder: "no / name"
