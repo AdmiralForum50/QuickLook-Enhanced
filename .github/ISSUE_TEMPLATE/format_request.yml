@@ -1,0 +1,27 @@
+name: Format request
+description: Ask for a previewer that does not exist yet
+title: "[Format] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: ext
+    attributes:
+      label: Extension(s)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who needs this and what do they need to see?
+      description: Full render, metadata only, structure listing…
+    validations:
+      required: true
+  - type: input
+    id: lib
+    attributes:
+      label: Suggested decoder library (optional)
+  - type: dropdown
+    id: licence
+    attributes:
+      label: Would you implement it?
+      options: ["Yes, with guidance", "No, just requesting"]
