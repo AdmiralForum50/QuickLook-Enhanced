@@ -1,0 +1,30 @@
+name: Shell hook problem
+description: Space does nothing, tray icon gone, Explorer restarts kill it
+title: "[Hook] "
+labels: ["shell-hook"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: Symptom
+      options: ["Space does nothing", "Tray icon missing", "Dies after Explorer restart", "Preview opens in the wrong place", "Works only after reinstall"]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happens right before it stops
+      description: Explorer restart, display sleep, dock/undock, RDP session, third-party shell tool…
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log tail (tray → Open log folder)
+      render: text
